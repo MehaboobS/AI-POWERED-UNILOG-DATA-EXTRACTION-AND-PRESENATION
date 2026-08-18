@@ -1,0 +1,6 @@
+{
+  "name": "Unilog Industrial Product Enrichment Platform",
+  "description": "Production-grade AI-powered industrial catalogue enrichment, taxonomy classification, attribute extraction, UOM normalization, deterministic validation, and human-in-the-loop review platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
